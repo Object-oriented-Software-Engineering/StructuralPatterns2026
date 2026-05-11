@@ -2,4 +2,5 @@
   <Project Path="ChainOfResponsibility/ChainOfResponsibility.csproj" />
   <Project Path="Decorator/Decorator.csproj" />
   <Project Path="FlyWeight/FlyWeight.csproj" Id="42ccd121-3d1a-4a70-9a35-f7d6c762aadb" />
+  <Project Path="Proxy/Proxy.csproj" Id="1792f030-03b4-431b-a7b2-043453a32bc5" />
 </Solution>
